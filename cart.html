@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Cart | Bloomé</title>
+<style>
+body{font-family:'Poppins',sans-serif;background:#fafafa;margin:0;}
+header{background:#c8d5cb;padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center;}
+header h1{color:#2d3e34;margin:0;}
+nav a{text-decoration:none;color:#2d3e34;font-weight:500;margin-left:1rem;}
+.container{max-width:1000px;margin:2rem auto;text-align:center;}
+table{width:100%;border-collapse:collapse;background:white;border-radius:10px;overflow:hidden;}
+th,td{padding:1rem;text-align:center;border-bottom:1px solid #eee;}
+th{background:#e4ece6;color:#2d3e34;}
+td img{width:80px;height:80px;object-fit:cover;border-radius:10px;}
+.summary{margin-top:1rem;display:flex;justify-content:flex-end;align-items:center;}
+.total{margin-right:1.5rem;font-weight:600;color:#2d3e34;}
+.checkout-btn{background:#4b7158;color:white;border:none;border-radius:8px;padding:0.8rem 1.8rem;cursor:pointer;}
+footer{background:#c8d5cb;padding:1rem;text-align:center;margin-top:3rem;color:#2d3e34;}
+</style>
+</head>
+<body>
+<header>
+  <h1>Bloomé</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="sale.html">Sale</a>
+    <a href="categories.html">Categories</a>
+    <a href="login.html">My Account</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h2>Your Cart</h2>
+  <table id="cartTable">
+    <thead>
+      <tr><th>Product</th><th>Name</th><th>Price</th><th>Qty</th><th>Action</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <div class="summary">
+    <div class="total" id="cartTotal">Total: RM0</div>
+    <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+  </div>
+</div>
+
+<footer>© 2025 Bloomé. All rights reserved.</footer>
+
+<script>
+let cart = JSON.parse(localStorage.getItem('bloome_cart')) || [];
+const tbody = document.querySelector('tbody');
+function renderCart(){
+  tbody.innerHTML='';
+  let total=0;
+  if(cart.length===0){
+    tbody.innerHTML='<tr><td colspan="5">Your cart is empty.</td></tr>';
+  } else {
+    cart.forEach((item,i)=>{
+      tbody.innerHTML+=`
+      <tr>
+        <td><img src="${item.img}"></td>
+        <td>${item.name}</td>
+        <td>RM${item.price}</td>
+        <td>
+          <button onclick="updateQty(${i},-1)">-</button>
+          ${item.quantity}
+          <button onclick="updateQty(${i},1)">+</button>
+        </td>
+        <td><button onclick="removeItem(${i})">Remove</button></td>
+      </tr>`;
+      total+=item.price*item.quantity;
+    });
+  }
+  document.getElementById('cartTotal').textContent='Total: RM'+total.toFixed(2);
+  localStorage.setItem('bloome_cart',JSON.stringify(cart));
+}
+function updateQty(i,change){
+  if(cart[i].quantity+change>0)cart[i].quantity+=change;
+  renderCart();
+}
+function removeItem(i){
+  cart.splice(i,1);
+  renderCart();
+}
+renderCart();
+	
+	// ✅ Checkout button link
+document.getElementById('checkoutBtn').addEventListener('click', () => {
+  const cart = JSON.parse(localStorage.getItem('bloome_cart')) || [];
+
+  if (cart.length === 0) {
+    alert("Your cart is empty! Add something first 😊");
+    return;
+  }
+
+  // Simpan total dan produk sebelum ke halaman checkout
+  localStorage.setItem('bloome_cart', JSON.stringify(cart));
+
+  // Terus redirect ke checkout.html
+  window.location.href = 'checkout.php';
+});
+
+</script>
+</body>
+</html>

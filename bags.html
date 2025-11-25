@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bags | Bloomé</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fafafa;
+      margin: 0;
+      color: #333;
+    }
+    header {
+      background-color: #c8d5cb;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header h1 { margin: 0; color: #2d3e34; }
+    nav a {
+      text-decoration: none;
+      color: #2d3e34;
+      font-weight: 500;
+      margin-left: 1rem;
+    }
+    nav a:hover { color: #4b7158; }
+
+    .container { max-width: 1200px; margin: 2rem auto; text-align: center; }
+    h2 { margin-bottom: 2rem; color: #2d3e34; }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      justify-items: center;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 15px;
+      padding: 1rem;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      transition: transform 0.2s ease;
+    }
+    .product-card:hover { transform: translateY(-5px); }
+
+    .product-card img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .product-card h4 { margin: 0.8rem 0 0.4rem; color: #2d3e34; }
+    .product-card p { margin: 0.3rem 0; font-weight: 500; color: #4b7158; }
+
+    button {
+      background: #4b7158;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 0.5rem 1rem;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+    button:hover { background: #2d3e34; }
+
+    footer {
+      background-color: #c8d5cb;
+      padding: 1rem;
+      text-align: center;
+      margin-top: 3rem;
+      color: #2d3e34;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bloomé</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="sale.html">Sale</a>
+      <a href="categories.html">Categories</a>
+      <a href="account.html">My Account</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>Our Bag Collection</h2>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="img/women shoulder bag.jpg" alt="">
+        <h4>Plain Shoulder Bag</h4>
+        <p>RM89</p>
+        <button onclick="addToCart(1, 'Plain Shoulder Bag', 89, 'img/women shoulder bag.jpg')">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="img/ripple crossbody bag.jpg" alt="Ripple Mini Crossbody">
+        <h4>Ripple Mini Crossbody</h4>
+        <p>RM75</p>
+        <button onclick="addToCart(2,'Ripple Mini Crossbody', 75, 'img/ripple crossbody bag.jpg')">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="img/korean backpack.jpg" alt="Korean Backpack">
+        <h4>Korean Backpack</h4>
+        <p>RM120</p>
+        <button onclick="addToCart(3, 'Korean Backpack', 120, 'img/korean backpack.jpg')">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="img/ENBEI Womens Large Beach Tote Bags.jpg" alt="Large Beach Tote Bag">
+        <h4>Large Beach Tote Bag</h4>
+        <p>RM135</p>
+        <button onclick="addToCart(4, 'Large Beach Tote Bag', 135, 'img/ENBEI Womens Large Beach Tote Bags.jpg')">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="img/🌎 Material_ The straw shoulder bag is made of….jpg" alt="Straw Shoulder Bag">
+        <h4>Straw Shoulder Bag</h4>
+        <p>RM155</p>
+        <button onclick="addToCart(5, 'Straw Shoulder Bag', 155 , 'img/🌎 Material_ The straw shoulder bag is made of….jpg')">Add to Cart</button>
+      </div>
+		<div class="product-card">
+        <img src="img/Backpacks.jpg" alt="">
+        <h4>Pink Floral Backpack&nbsp;&nbsp;</h4>
+        <p>RM135</p>
+        <button onclick="addToCart(6, 'Pink Floral Backpack', 135, 'img/Backpacks.jpg')">Add to Cart</button>
+      </div>
+		<div class="product-card">
+        <img src="img/Jacquard Fabric Handbag.jpg" alt="Large Beach Tote Bag">
+        <h4>Jacquard Fabric Handbag&nbsp;</h4>
+        <p>RM230</p>
+        <button onclick="addToCart(7, 'Jacquard Fabric Handbag', 230 , 'img/Jacquard Fabric Handbag.jpg')">Add to Cart</button>
+      </div>
+		<div class="product-card">
+        <img src="img/Pleated fluid tote bag.jpg" alt="">
+        <h4>Pleated Fluid Totebag&nbsp;</h4>
+        <p>RM115</p>
+        <button onclick="addToCart(8, 'Pleated Fluid Totebag', 115, 'img/Pleated fluid tote bag.jpg')">Add to Cart</button>
+      </div>
+		<div class="product-card">
+        <img src="img/Roxbury Crescent Shoulder Bag.jpg" alt="">
+        <h4>Crescent Shoulder Bag</h4>
+        <p>RM200&nbsp;</p>
+        <button onclick="addToCart(9, 'Crescent Shoulder Bag', 200, 'img/Roxbury Crescent Shoulder Bag.jpg')">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="img/COACH Legacy Pebbled Leather Tote Bag.jpg" alt="">
+        <h4>Pebbled Leather Totebag&nbsp;&nbsp;</h4>
+        <p>RM159</p>
+        <button onclick="addToCart(10 ,'Pebbled Leather Totebag', 159 , 'img/COACH Legacy Pebbled Leather Tote Bag.jpg')">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>© 2025 Bloomé. All rights reserved.</footer>
+
+  <script>
+function addToCart(id, name, price, img) {
+  let cart = JSON.parse(localStorage.getItem('bloome_cart')) || [];
+
+  const existing = cart.find(item => item.id === id);
+
+  if (existing) {
+    existing.quantity++;
+  } else {
+    cart.push({
+      id: id,
+      name: name,
+      price: price,
+      img: img,
+      quantity: 1
+    });
+  }
+
+  // WAJIB letak DALAM function
+  localStorage.setItem('bloome_cart', JSON.stringify(cart));
+  alert(`${name} added to cart!`);
+}
+</script>
+
+</body>
+</html>

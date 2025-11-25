@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>All Products | Bloomé</title>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fafafa;
+      margin: 0;
+      color: #2d3e34;
+    }
+
+    /* HEADER */
+    header {
+      background-color: #c8d5cb;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #2d3e34;
+      margin-left: 1rem;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #4b7158;
+    }
+
+    /* PAGE TITLE */
+    h2 {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 2rem;
+      color: #2d3e34;
+    }
+
+    /* PRODUCT GRID */
+    .product-grid {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 10px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .product-card {
+      background: white;
+      padding: 1rem;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      transition: 0.2s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .product-card img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+	  
+	.old-price {
+      text-decoration: line-through;
+      color: #b24d57;
+      font-size: 0.9rem;
+    }
+
+    .new-price {
+      color: #2d7f47;
+      font-weight: 600;
+      font-size: 1.1rem;
+    }  
+
+    button {
+      margin-top: 10px;
+      background: #4b7158;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.2s ease;
+    }
+
+    button:hover {
+      background: #2d3e34;
+    }
+
+    footer {
+      margin-top: 3rem;
+      background: #c8d5cb;
+      padding: 1rem;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Bloomé</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="sale.html">Sale</a>
+      <a href="categories.html">Categories</a>
+      <a href="login.html">My Account</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <h2>All Products</h2>
+
+  <div class="product-grid">
+
+    <!-- PRODUCT 1 -->
+    <div class="product-card">
+      <img src="img/Adidas Campus 00s.jpg" alt="">
+      <h4>Adidas Campus 00s</h4>
+      <p class="old-price">RM289</p>
+      <p class="new-price">RM230</p>
+      <button onclick="addToCart('Adidas Campus 00s', 230 , 'img/Adidas Campus 00s.jpg')">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 2 -->
+    <div class="product-card">
+      <img src="img/Pelle Brown Flat Loafers.jpg" alt="">
+      <h4>Pelle Brown Flat Loafers</h4>
+      <p class="old-price">RM210</p>
+      <p class="new-price">RM169</p>
+      <button onclick="addToCart('Pelle Brown Flat Loafers', 169, 'img/Pelle Brown Flat Loafers.jpg')">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 3 -->
+    <div class="product-card">
+      <img src="img/Ballerina Flats Shoes.jpg" alt="">
+      <h4>Yara Ballet Flat Primrose</h4>
+      <p class="old-price">RM120</p>
+      <p class="new-price">RM95</p>
+      <button onclick="addToCart('Yara Ballet Flat Primrose', 95 , 'img/Yara Ballet Flat in Primrose.jpg')">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 4 -->
+    <div class="product-card">
+      <img src="img/Round Toe Buckle Bow Heels (1).jpg" alt="">
+      <h4>Buckle Bow Heels</h4>
+      <p>RM99</p>
+      <button onclick="addToCart('Buckle Bow Heels', 99, 'img/Round Toe Buckle Bow Heels (1).jpg')">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 5 -->
+    <div class="product-card">
+      <img src="img/Unisex Sneakers.jpg" alt="">
+      <h4>Unisex Sneakers</h4>
+      <p class="old-price">RM399</p>
+      <p class="new-price">RM320</p>
+      <button onclick="addToCart('Unisex Sneakers', 320 , 'img/Unisex Sneakers.jpg')">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 6 -->
+    <div class="product-card">
+      <img src="img/korean backpack.jpg" alt="">
+      <h4>Korean Backpack</h4>
+      <p>RM120</p>
+      <button onclick="addToCart('Korean Backpack', 120, 'images/bag1.jpg')">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 7 -->
+    <div class="product-card">
+      <img src="img/ripple crossbody bag.jpg" alt="">
+      <h4>Ripple Mini Crossbody</h4>
+      <p class="old-price">RM75</p>
+      <p class="new-price">RM69</p>
+      <button onclick="addToCart('Ripple Mini Crossbody', 69, 'images/bag2.jpg')">Add to Cart</button>
+    </div>
+
+    <!-- PRODUCT 8 -->
+	  
+      <div class="product-card">
+        <img src="img/printed summer dress.jpg" alt="Printed Summer Dress">
+        <h4>Printed Summer Dress&nbsp;</h4>
+        <p>RM178</p>
+        <button onclick="addToCart('Printed Summer Dress', 178, 'img/printed summer dress.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Basic Knit Cardigan.jpg" alt="Basic Knit Cardigan">
+        <h4>Basic Knit Cardigan&nbsp;</h4>
+        <p>RM130</p>
+        <button onclick="addToCart('Basic Knit Cardigan', 130 , 'img/Basic Knit Cardigan.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/floral blouse print.jpg" alt="Ladies Floral Top">
+        <h4>Ladies Floral Top&nbsp;</h4>
+        <p>RM139</p>
+        <button onclick="addToCart('Ladies Floral Top',139, 'img/floral blouse print.jpg')">Add to Cart</button>
+      </div>
+		
+      <div class="product-card">
+        <img src="img/Toddler Girls Square Frame Fashion Glasses.jpg" alt="">
+        <h4>Girl Square Glasses&nbsp;</h4>
+        <p>RM99</p>
+        <button onclick="addToCart('Girl Square Glasses', 99, 'img/Toddler Girls Square Frame Fashion Glasses.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Casio Dolphin Leather Watch for Women in Brown.jpg" alt="">
+        <h4>Casio Dolphine Watch</h4>
+        <p class="old-price">RM230</p>
+      <p class="new-price">RM215</p>
+        <button onclick="addToCart('Casio Dolphine Watch', 215, 'img/Casio Dolphin Leather Watch for Women in Brown.jpg')">Add to Cart</button>
+      </div>
+		
+      <div class="product-card">
+        <img src="img/Baseball Cap.jpg" alt="">
+        <h4>American Baseball Cap&nbsp;</h4>
+        <p>RM40</p>
+        <button onclick="addToCart('American Baseball Cap', 40 , 'img/Baseball Cap.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Wide Brim Hat.jpg" alt="">
+        <h4>Wide Brim Hat&nbsp;</h4>
+        <p>RM50</p>
+        <button onclick="addToCart('Wide Brim Hat', 50, 'img/Wide Brim Hat.jpg')">Add to Cart</button>
+      </div>
+		
+	  <div class="product-card">
+        <img src="img/Letter Embroidered Baseball Cap.jpg" alt="">
+        <h4>Letter Embroidered Baseball Cap&nbsp;</h4>
+        <p>RM49</p>
+        <button onclick="addToCart('Letter Embroidered Baseball Cap', 49, 'img/Letter Embroidered Baseball Cap.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Laneige Lip Glowy Balm.jpg" alt="">
+        <h4>Laneige Lip Glowy Balm&nbsp;</h4>
+        <p>RM70</p>
+        <button onclick="addToCart('Laneige Lip Glowy Balm', 70 , 'img/Laneige Lip Glowy Balm.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/red zara temptation.jpg" alt="">
+        <h4>Red Zara Temptation&nbsp;</h4>
+        <p>RM89</p>
+        <button onclick="addToCart('Red Zara Temptation', 89 , 'img/red zara temptation.jpg')">Add to Cart</button>
+      </div>	  
+	
+		
+	  <div class="product-card">
+        <img src="img/ASICS Gel-Rocket  Volleyball Shoes.jpg" alt="">
+        <h4>&nbsp; Asics Volleyball Shoes &nbsp;&nbsp;</h4>
+        <p>RM315</p>
+        <button onclick="addToCart('Asics Volleyball Shoes', 315 , 'img/ASICS Gel-Rocket  Volleyball Shoes.jpg')">Add to Cart</button>
+      </div>
+		  
+	   <div class="product-card">
+        <img src="img/Wide Leg Jeans.jpg" alt="Wide Leg Jeans">
+        <h4>Wide Leg Jeans&nbsp;</h4>
+        <p>RM115</p>
+        <button onclick="addToCart('Wide Leg Jeans', 115 , 'img/Wide Leg Jeans.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Maxi Long Skirts.jpg" alt="Maxi Long Skirts">
+        <h4>Maxi Long Skirts&nbsp;</h4>
+        <p class="old-price">RM89</p>
+      <p class="new-price">RM75</p>
+        <button onclick="addToCart('Maxi Long Skirts', 75 , 'img/Maxi Long Skirts.jpg')">Add to Cart</button>
+      </div>
+		
+	  <div class="product-card">
+        <img src="img/floral-scarf.jpg" alt="">
+        <h4>Floral Blue Scarf&nbsp; &nbsp;</h4>
+        <p class="old-price">RM82</p>
+      <p class="new-price">RM70</p>
+        <button onclick="addToCart('Floral Blue Scarf', 70 , 'img/floral-scarf.jpg')">Add to Cart</button>
+      </div>
+		
+	  <div class="product-card">
+        <img src="img/lil cupcake bucket hat.jpg" alt="">
+        <h4>Lil Cupcake Bucket Hat&nbsp; &nbsp;&nbsp;</h4>
+        <p class="old-price">RM70</p>
+      <p class="new-price">RM59</p>
+        <button onclick="addToCart('Lil Cupcake Bucket Hat', 59 , 'img/lil cupcake bucket hat.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Style Grey Hat (1).jpg" alt="">
+        <h4>Style Grey Hat&nbsp; &nbsp;&nbsp;</h4>
+        <p>RM49</p>
+        <button onclick="addToCart('Style Grey Hat', 49, 'img/Style Grey Hat (1).jpg')">Add to Cart</button>
+      </div>	
+		  
+	  <div class="product-card">
+        <img src="img/Dior Tightline Liner.jpg" alt="">
+        <h4>Dior Tightline Liner&nbsp;</h4>
+        <p class="old-price">RM49</p>
+      <p class="new-price">RM39</p>
+        <button onclick="addToCart('Dior Tightline Liner', 39 , 'img/Dior Tightline Liner.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Mac Shimmer Blush.jpg" alt="">
+        <h4>Mac Shimmer Blush&nbsp; &nbsp;</h4>
+        <p>RM80</p>
+        <button onclick="addToCart('Mac Shimmer Blush', 80 , 'img/Mac Shimmer Blush.jpg')">Add to Cart</button>
+      </div>
+		
+	  <div class="product-card">
+        <img src="img/Maybelline Sky High mascara.jpg" alt="">
+        <h4>Maybelline Sky High Mascara&nbsp; &nbsp;&nbsp;</h4>
+        <p>RM35</p>
+        <button onclick="addToCart('Maybelline Sky High Mascara', 35 , 'img/Maybelline Sky High mascara.jpg')">Add to Cart</button>
+      </div>
+		  
+	  <div class="product-card">
+        <img src="img/cat eye matte.jpg" alt="">
+        <h4>Cat Eye Matte Glasses &nbsp;</h4>
+        <p class="old-price">RM100</p>
+      <p class="new-price">RM85</p>
+        <button onclick="addToCart('Cat Eye Matte Glasses', 85 , 'img/cat eye matte.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Plain Faux Fur Earmuffs.jpg" alt="">
+        <h4>Plain Faux Fur Earmuffs&nbsp; &nbsp;</h4>
+        <p>RM75</p>
+        <button onclick="addToCart('Plain Faux Fur Earmuffs', 75, 'img/Plain Faux Fur Earmuffs.jpg')">Add to Cart</button>
+      </div>
+		
+	  <div class="product-card">
+        <img src="img/escama pearl earrings.jpg" alt="">
+        <h4>Escama Pearl Earrings&nbsp;</h4>
+        <p>RM49</p>
+        <button onclick="addToCart('Escama Pearl Earrings', 49 , 'img/escama pearl earrings.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Gema Crystal Bracelet.jpg" alt="">
+        <h4>Gema Crystal Bracelet&nbsp; &nbsp;</h4>
+        <p>RM99</p>
+        <button onclick="addToCart('Gema Crystal Bracelet', 99, 'img/Gema Crystal Bracelet.jpg')">Add to Cart</button>
+      </div>
+		  
+	  <div class="product-card">
+        <img src="img/Bow Decor Bucket Hat.jpg" alt="">
+        <h4>Pink Bow Decor Hat&nbsp;</h4>
+        <p>RM55</p>
+        <button onclick="addToCart('Pink Bow Decor Hat', 55 , 'img/Bow Decor Bucket Hat.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Disco-Cowgirl-Star-Printed-Denim-Hat-5.jpg" alt="">
+        <h4>Cowgirl Denim Hat&nbsp; &nbsp;</h4>
+        <p>RM99</p>
+        <button onclick="addToCart('Cowgirl Denim Hat', 99, 'img/Disco-Cowgirl-Star-Printed-Denim-Hat-5.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Toddler Girls Straw Sun Hat.jpg" alt="">
+        <h4>&nbsp; &nbsp; &nbsp; Straw Sun Hat&nbsp; &nbsp; &nbsp;</h4>
+        <p>RM70</p>
+        <button onclick="addToCart('Straw Sun Hat', 70, 'img/Toddler Girls Straw Sun Hat.jpg')">Add to Cart</button>
+      </div>
+		  
+      <div class="product-card">
+        <img src="img/Woven Cross Strap Sandals.jpg" alt="" width="736" height="736">
+        <h4>Woven Cross Strap Sandals&nbsp;</h4>
+        <p>RM115</p>
+        <button onclick="addToCart('Woven Cross Strap Sandals', 115, 'img/Woven Cross Strap Sandals.jpg')">Add to Cart</button>
+      </div>
+		
+	 <div class="product-card">
+        <img src="img/Dwarves Handmade Leather Women Michaela Mary Jane Flats in 9 Colors - 7_5 _ Khaki.jpg" alt="">
+        <h4>Dwarve Mary Jane Flats&nbsp;</h4>
+        <p>RM230</p>
+        <button onclick="addToCart('Dwarve Mary Jane Flats', 230 , 'img/Dwarves Handmade Leather Women Michaela Mary Jane Flats in 9 Colors - 7_5 _ Khaki.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/New Balance-237 Sneaker.jpg" alt="" width="736" height="736">
+        <h4>New Balance-237 Sneaker&nbsp;</h4>
+        <p>RM359</p>
+        <button onclick="addToCart('New Balance-237 Sneaker', 359 , 'img/New Balance-237 Sneaker.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Sloane Cream  Sandals.jpg" alt="" width="736" height="1030">
+        <h4>Sloane Cream Sandals&nbsp;</h4>
+         <p class="old-price">RM140</p>
+        <p class="new-price">RM110</p>
+        <button onclick="addToCart('Sloane Cream Sandals', 110 , 'img/Sloane Cream  Sandals.jpg')">Add to Cart</button>
+      </div>
+		  
+	  <div class="product-card">
+        <img src="img/product-4-1.jpg" alt=>
+        <h4>Floral Jeans&nbsp;</h4>
+        <p>RM 60 </p>
+        <button onclick="addToCart('Floral Jeans', 60 , 'img/product-4-1.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Printed cotton lace-detail blouse.jpg" alt=>
+        <h4>Cotton Lace Blouse&nbsp;</h4>
+        <p>RM99</p>
+        <button onclick="addToCart('Cotton Lace Blouse', 99 , 'img/Printed cotton lace-detail blouse.jpg')">Add to Cart</button>
+      </div>
+		
+	  <div class="product-card">
+        <img src="img/Cleobella Kyla Print Organic Cotton Top in Amara Floral Print at Nordstrom, Size X-Small.jpg" alt="">
+        <h4>Cotton Floral Top&nbsp;</h4>
+        <p>RM120</p>
+        <button onclick="addToCart('Cotton Floral Top', 120, 'img/Cleobella Kyla Print Organic Cotton Top in Amara Floral Print at Nordstrom, Size X-Small.jpg')">Add to Cart</button>
+      </div>
+		  
+	  <div class="product-card">
+        <img src="img/Hair Clip with Bow.jpg" alt="">
+        <h4>&nbsp;Hair Clip With Bow</h4>
+        <p>RM65</p>
+        <button onclick="addToCart('Hair Clip With Bow', 65 , 'img/Hair Clip with Bow.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Diamond Dial Bangle Watch.jpg" alt="">
+        <h4>Diamond Dial Bangle Watch&nbsp; &nbsp;</h4>
+        <p>RM359</p>
+        <button onclick="addToCart('Diamond Dial Bangle Watch', 359 , 'img/Diamond Dial Bangle Watch.jpg')">Add to Cart</button>
+      </div>	
+
+      <div class="product-card">
+        <img src="img/Monaco Necklace in Gold _ Birdy Grey.jpg" alt="">
+        <h4>&nbsp; &nbsp; &nbsp; Monaco Necklace&nbsp; &nbsp; &nbsp;</h4>
+        <p>RM89</p>
+        <button onclick="addToCart('Monaco Necklace', 89 , 'img/Monaco Necklace in Gold _ Birdy Grey.jpg')">Add to Cart</button>
+      </div>
+		  
+	  <div class="product-card">
+        <img src="img/Pleated fluid tote bag.jpg" alt="">
+        <h4>Pleated Fluid Totebag&nbsp;</h4>
+        <p>RM115</p>
+        <button onclick="addToCart('Pleated Fluid Totebag', 115, 'img/Pleated fluid tote bag.jpg')">Add to Cart</button>
+      </div>
+		  
+		<div class="product-card">
+        <img src="img/Roxbury Crescent Shoulder Bag.jpg" alt="">
+        <h4>Crescent Shoulder Bag</h4>
+        <p>RM200&nbsp;</p>
+        <button onclick="addToCart('Crescent Shoulder Bag', 200, 'img/Roxbury Crescent Shoulder Bag.jpg')">Add to Cart</button>
+      </div>
+		  
+      <div class="product-card">
+        <img src="img/COACH Legacy Pebbled Leather Tote Bag.jpg" alt="">
+        <h4>Pebbled Leather Totebag&nbsp;&nbsp;</h4>
+        <p>RM159</p>
+        <button onclick="addToCart('Pebbled Leather Totebag', 159 , 'img/COACH Legacy Pebbled Leather Tote Bag.jpg')">Add to Cart</button>
+      </div>
+	  
+	  <div class="product-card">
+        <img src="img/Maybelline Sky High mascara.jpg" alt="">
+        <h4>Maybelline Sky High Mascara&nbsp; &nbsp;&nbsp;</h4>
+        <p>RM35</p>
+        <button onclick="addToCart('Maybelline Sky High Mascara', 35 , 'img/Maybelline Sky High mascara.jpg')">Add to Cart</button>
+      </div>
+
+
+      <div class="product-card">
+        <img src="img/Pack Of 3 Pearl Necklaces.jpg" alt="">
+        <h4>Pack Of 3 Pearl Necklaces&nbsp;</h4>
+        <p>RM110</p>
+        <button onclick="addToCart('Pack Of 3 Pearl Necklaces', 110 , 'img/Pack Of 3 Pearl Necklaces.jpg')">Add to Cart</button>
+      </div>
+		  
+	  <div class="product-card">
+        <img src="img/White Peanut Snoopy Cap.jpg" alt="">
+        <h4>White Peanut Snoopy Cap&nbsp;</h4>
+        <p>RM115</p>
+        <button onclick="addToCart('White Peanut Snoopy Cap', 115, 'img/White Peanut Snoopy Cap.jpg')">Add to Cart</button>
+      </div>
+		  
+	  <div class="product-card">
+        <img src="img/hourglass brush travel set.jpg" alt="">
+        <h4>Hourglass Brush Travel Set &nbsp; &nbsp;&nbsp;</h4>
+        <p>RM50</p>
+        <button onclick="addToCart('Hourglass Brush Travel Set ', 50 , 'img/hourglass brush travel set.jpg')">Add to Cart</button>
+      </div>
+	  
+	  <div class="product-card">
+        <img src="img/Letter Embroidered Baseball Cap.jpg" alt="">
+        <h4>Letter Embroidered Baseball Cap&nbsp;</h4>
+        <p>RM49</p>
+        <button onclick="addToCart('Letter Embroidered Baseball Cap', 49, 'img/Letter Embroidered Baseball Cap.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Charlotte Tilbury Pillow Talk Beauty Soulmates Powder + Blush — Flawless Peach.jpg" alt="">
+        <h4>CB Pillow Peach Blush</h4>
+       <p class="old-price">RM80</p>
+      <p class="new-price">RM59</p>
+        <button onclick="addToCart('CB Pillow Peach Blush', 59, 'img/Charlotte Tilbury Pillow Talk Beauty Soulmates Powder + Blush — Flawless Peach.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Rare Beauty Blush.jpg" alt="">
+        <h4>Rare Beauty Blush&nbsp; &nbsp;&nbsp;</h4>
+        <p class="old-price">RM99</p>
+        <p class="new-price">RM80</p>
+        <button onclick="addToCart('Rare Beauty Blush', 80, 'img/Rare Beauty Blush.jpg')">Add to Cart</button>
+      </div>
+		  
+	  <div class="product-card">
+        <img src="img/Oversized blouse.jpg" alt="">
+        <h4>Oversized Blouse&nbsp;</h4>
+        <p>RM90</p>
+        <button onclick="addToCart('Oversized Blouse', 90, 'img/Oversized blouse.jpg')">Add to Cart</button>
+      </div>
+	  
+	  <div class="product-card">
+        <img src="img/women shoulder bag.jpg" alt="">
+        <h4>Plain Shoulder Bag</h4>
+        <p>RM89</p>
+        <button onclick="addToCart('Plain Shoulder Bag', 89, 'img/women shoulder bag.jpg')">Add to Cart</button>
+      </div>
+		
+      <div class="product-card">
+        <img src="img/Preppy Style Cute Cardigan Sweater.jpg" alt="">
+        <h4>Preppy Sweater Cardigan&nbsp;</h4>
+        <p class="old-price">RM268</p>
+      <p class="new-price">RM230</p>
+        <button onclick="addToCart('Preppy Sweater Cardigan', 268, 'img/Preppy Style Cute Cardigan Sweater.jpg')">Add to Cart</button>
+      </div>
+		  
+	  <div class="product-card">
+        <img src="img/ENBEI Womens Large Beach Tote Bags.jpg" alt="Large Beach Tote Bag">
+        <h4>Large Beach Tote Bag</h4>
+        <p>RM135</p>
+        <button onclick="addToCart('Large Beach Tote Bag', 135, 'img/ENBEI Womens Large Beach Tote Bags.jpg')">Add to Cart</button>
+      </div>
+		  
+      <div class="product-card">
+        <img src="img/🌎 Material_ The straw shoulder bag is made of….jpg" alt="Straw Shoulder Bag">
+        <h4>Straw Shoulder Bag</h4>
+        <p>RM155</p>
+        <button onclick="addToCart('Straw Shoulder Bag', 155 , 'img/🌎 Material_ The straw shoulder bag is made of….jpg')">Add to Cart</button>
+      </div>
+		  
+		<div class="product-card">
+        <img src="img/Backpacks.jpg" alt="">
+        <h4>Pink Floral Backpack&nbsp;&nbsp;</h4>
+        <p>RM135</p>
+        <button onclick="addToCart('Pink Floral Backpack', 135, 'img/Backpacks.jpg')">Add to Cart</button>
+      </div>
+		  
+		<div class="product-card">
+        <img src="img/Jacquard Fabric Handbag.jpg" alt="Large Beach Tote Bag">
+        <h4>Jacquard Fabric Handbag&nbsp;</h4>
+        <p>RM230</p>
+        <button onclick="addToCart('Jacquard Fabric Handbag', 230 , 'img/Jacquard Fabric Handbag.jpg')">Add to Cart</button>
+      </div>
+		  
+	  <div class="product-card">
+        <img src="img/ANESSA Perfect UV Sunscreen Skincare Spray 60g.jpg" alt="">
+        <h4>&nbsp; &nbsp; &nbsp; Aneesa UV Sunscreen&nbsp; &nbsp; &nbsp;</h4>
+        <p>RM45</p>
+        <button onclick="addToCart('Aneesa UV Sunscreen', 45 , 'img/ANESSA Perfect UV Sunscreen Skincare Spray 60g.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/ELF perfect settings spray.jpg" alt="">
+        <h4>Elf Perfect Setting Spray&nbsp;&nbsp;</h4>
+        <p>RM65</p>
+        <button onclick="addToCart('Elf Perfect Setting Spray', 65 , 'img/ELF perfect settings spray.jpg')">Add to Cart</button>
+      </div> 
+	  	  
+  </div>
+  <footer>© 2025 Bloomé. All rights reserved.</footer>
+
+  <script>
+    function addToCart(name, price, img) {
+      let cart = JSON.parse(localStorage.getItem("bloome_cart")) || [];
+      const exist = cart.find(p => p.name === name);
+
+      if (exist) exist.quantity++;
+      else cart.push({ name, price, img, quantity: 1 });
+
+      localStorage.setItem("bloome_cart", JSON.stringify(cart));
+      alert(name + " added to cart!");
+    }
+  </script>
+
+</body>
+</html>

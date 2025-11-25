@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us — Bloomé</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <style>
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #fafafa;
+  color: #2d3e34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+		header {
+      background-color: #c8d5cb;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 { margin: 0; }
+
+
+/* ⭐ NAVBAR — SAME AS OTHER PAGES ⭐ */
+.navbar {
+  background-color: #c8d5cb;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .logo {
+  font-size: 32px;
+  font-weight: 1000;
+  color: #2d3e34;
+  font-family:'Poppins','sans-serif';
+  	
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #2d3e34;
+  font-weight: 400;
+  transition: 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #5f7d6a;
+}
+
+main {
+  flex: 1;
+}
+
+/* MAIN SECTION */
+.wrapper {
+  width: 70%;
+  margin: 60px auto;
+  text-align: center;
+}
+
+h1 {
+  font-size: 36px;
+  margin-bottom: 15px;
+  color: #grey; /* lebih natural & match theme */
+}
+
+p.big {
+  font-size: 17px;
+  width: 80%;
+  margin: 0 auto;
+  line-height: 1.8;
+  color: #5f5f5f;
+}
+
+/* BOXES */
+.info-boxes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 50px;
+}
+
+.box {
+  background: white;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  text-align: left;
+}
+
+.box h3 {
+  color: #4b7158; /* match theme */
+  margin: 0 0 12px 0;
+}
+
+.box p {
+  margin: 0;
+  font-size: 15px;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* ⭐ FOOTER — FIXED TO MATCH OTHER PAGES ⭐ */
+footer {
+  background-color: #c8d5cb;
+  padding: 1rem;
+  text-align: center;
+  margin-top: auto;
+  color: #475a50;   /* BEFORE: not matching */
+  font-weight: 400;
+}
+</style>
+
+</head>
+<body>
+
+    <!-- ⭐ UPDATED NAV SAME AS OTHER PAGES ⭐ -->
+    <header class="navbar">
+        <div class="logo">Bloomé</div>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="sale.html">Sale</a>
+            <a href="categories.html">Categories</a>
+            <a href="login.html">My Account</a>
+            <a href="about_us.html" class="active">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- CONTENT -->
+    <div class="wrapper">
+        <h1>About Bloomé</h1>
+        <p class="big">
+          Bloomé was created with a simple intention — to bring elegance, warmth and timeless beauty into your everyday moments.
+            We believe in soft aesthetics, clean design and products that make life feel a little more charming.
+      </p>
+
+        <div class="info-boxes">
+            <div class="box">
+                <h3>Our Story</h3>
+                <p>Born from a love of minimal elegance, Bloomé grew from small handmade items into a brand that focuses on gentle, beautiful living.</p>
+            </div>
+
+            <div class="box">
+                <h3>Our Values</h3>
+                <p>We prioritise quality, comfort and thoughtful design. Every piece is curated to bring you calmness and joy.</p>
+            </div>
+
+            <div class="box">
+                <h3>Our Promise</h3>
+                <p>Your experience matters. We make sure every order, every product and every detail is handled with care.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 Bloomé — All rights reserved.
+    </footer>
+
+</body>
+</html>

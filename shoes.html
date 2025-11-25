@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shoes | Bloomé</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fafafa;
+      margin: 0;
+      color: #333;
+    }
+    header {
+      background-color: #c8d5cb;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header h1 { margin: 0; color: #2d3e34; }
+    nav a {
+      text-decoration: none;
+      color: #2d3e34;
+      font-weight: 500;
+      margin-left: 1rem;
+    }
+    nav a:hover { color: #4b7158; }
+
+    .container { max-width: 1200px; margin: 2rem auto; text-align: center; }
+    h2 { margin-bottom: 2rem; color: #2d3e34; }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      justify-items: center;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 15px;
+      padding: 1rem;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      transition: transform 0.2s ease;
+    }
+    .product-card:hover { transform: translateY(-5px); }
+
+    .product-card img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .product-card h4 { margin: 0.8rem 0 0.4rem; color: #2d3e34; }
+    .product-card p { margin: 0.3rem 0; font-weight: 500; color: #4b7158; }
+
+    button {
+      background: #4b7158;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 0.5rem 1rem;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+    button:hover { background: #2d3e34; }
+
+    footer {
+      background-color: #c8d5cb;
+      padding: 1rem;
+      text-align: center;
+      margin-top: 3rem;
+      color: #2d3e34;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bloomé</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="sale.html">Sale</a>
+      <a href="categories.html">Categories</a>
+      <a href="account.html">My Account</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>Our Shoes Collection</h2>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="img/Adidas Campus 00s.jpg" alt="Adidas Campus 00s" width="1179" height="1179">
+        <h4>Adidas Campus 00s</h4>
+        <p>RM289</p>
+        <button onclick="addToCart(11,'Adidas Campus 00s', 289, 'img/Adidas Campus 00s.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Pelle Brown Flat Loafers.jpg" alt="Pelle Brown Flat Loafers" width="1179" height="1179">
+        <h4>Pelle Brown Flat Loafers</h4>
+        <p>RM210</p>
+        <button onclick="addToCart(12,'Pelle Brown Flat Loafers', 210, 'img/Pelle Brown Flat Loafers.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Round Toe Buckle Bow Heels (1).jpg" alt="Round Toe Buckle Bow Heels" width="1179" height="1179">
+        <h4>Round Toe Buckle Bow Heels</h4>
+        <p>RM99</p>
+        <button onclick="addToCart(13,'Round Toe Buckle Bow Heels', 99, 'img/Round Toe Buckle Bow Heels (1).jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Unisex Sneakers.jpg" alt="Unisex Sneakers">
+        <h4>Unisex Sneakers</h4>
+        <p>RM399</p>
+        <button onclick="addToCart(14,'Unisex Sneakers', 399, 'img/Unisex Sneakers.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Ballerina Flats Shoes.jpg" alt="" width="736" height="736">
+        <h4>Yara Ballet Flat in Primrose</h4>
+        <p>RM120</p>
+        <button onclick="addToCart(15,'Yara Ballet Flat in Primrose', 120, 'img/Ballerina Flats Shoes.jpg')">Add to Cart</button>
+      </div>
+		
+	  <div class="product-card">
+        <img src="img/ASICS Gel-Rocket  Volleyball Shoes.jpg" alt="">
+        <h4>&nbsp; Asics Volleyball Shoes &nbsp;&nbsp;</h4>
+        <p>RM315</p>
+        <button onclick="addToCart(16,'Asics Volleyball Shoes', 315 , 'img/ASICS Gel-Rocket  Volleyball Shoes.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Woven Cross Strap Sandals.jpg" alt="" width="736" height="736">
+        <h4>Woven Cross Strap Sandals&nbsp;</h4>
+        <p>RM115</p>
+        <button onclick="addToCart(17,'Woven Cross Strap Sandals', 115, 'img/Woven Cross Strap Sandals.jpg')">Add to Cart</button>
+      </div>
+		
+	 <div class="product-card">
+        <img src="img/Dwarves Handmade Leather Women Michaela Mary Jane Flats in 9 Colors - 7_5 _ Khaki.jpg" alt="">
+        <h4>Dwarve Mary Jane Flats&nbsp;</h4>
+        <p>RM230</p>
+        <button onclick="addToCart(18,'Dwarve Mary Jane Flats', 230 , 'img/Dwarves Handmade Leather Women Michaela Mary Jane Flats in 9 Colors - 7_5 _ Khaki.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/New Balance-237 Sneaker.jpg" alt="" width="736" height="736">
+        <h4>New Balance-237 Sneaker&nbsp;</h4>
+        <p>RM359</p>
+        <button onclick="addToCart(19,'New Balance-237 Sneaker', 359 , 'img/New Balance-237 Sneaker.jpg')">Add to Cart</button>
+      </div>
+		
+	  
+
+      <div class="product-card">
+        <img src="img/Sloane Cream  Sandals.jpg" alt="" width="736" height="1030">
+        <h4>Sloane Cream Sandals&nbsp;</h4>
+        <p>RM110</p>
+        <button onclick="addToCart(20, 'Sloane Cream Sandals', 110 , 'img/Sloane Cream  Sandals.jpg')">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>© 2025 Bloomé. All rights reserved.</footer>
+
+  <script>
+function addToCart(id, name, price, img) {
+  let cart = JSON.parse(localStorage.getItem('bloome_cart')) || [];
+
+  const existing = cart.find(item => item.id === id);
+
+  if (existing) {
+    existing.quantity++;
+  } else {
+    cart.push({
+      id: id,
+      name: name,
+      price: price,
+      img: img,
+      quantity: 1
+    });
+  }
+
+  // WAJIB letak DALAM function
+  localStorage.setItem('bloome_cart', JSON.stringify(cart));
+  alert(`${name} added to cart!`);
+}
+</script>
+
+</body>
+</html>

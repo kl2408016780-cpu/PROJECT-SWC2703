@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessories | Bloomé</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fafafa;
+      margin: 0;
+      color: #333;
+    }
+    header {
+      background-color: #c8d5cb;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header h1 { margin: 0; color: #2d3e34; }
+    nav a {
+      text-decoration: none;
+      color: #2d3e34;
+      font-weight: 500;
+      margin-left: 1rem;
+    }
+    nav a:hover { color: #4b7158; }
+
+    .container { max-width: 1200px; margin: 2rem auto; text-align: center; }
+    h2 { margin-bottom: 2rem; color: #2d3e34; }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      justify-items: center;
+    }
+
+    .product-card {
+      background: white;
+      border-radius: 15px;
+      padding: 1rem;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      transition: transform 0.2s ease;
+    }
+    .product-card:hover { transform: translateY(-5px); }
+
+    .product-card img {
+      width: 180px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .product-card h4 { margin: 0.8rem 0 0.4rem; color: #2d3e34; }
+    .product-card p { margin: 0.3rem 0; font-weight: 500; color: #4b7158; }
+
+    button {
+      background: #4b7158;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 0.5rem 1rem;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+    button:hover { background: #2d3e34; }
+
+    footer {
+      background-color: #c8d5cb;
+      padding: 1rem;
+      text-align: center;
+      margin-top: 3rem;
+      color: #2d3e34;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bloomé</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="sale.html">Sale</a>
+      <a href="categories.html">Categories</a>
+      <a href="account.html">My Account</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h2>Accessories&nbsp;</h2>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="img/Toddler Girls Square Frame Fashion Glasses.jpg" alt="">
+        <h4>Girl Square Glasses&nbsp;</h4>
+        <p>RM99</p>
+        <button onclick="addToCart(31,'Girl Square Glasses', 99, 'img/Toddler Girls Square Frame Fashion Glasses.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Casio Dolphin Leather Watch for Women in Brown.jpg" alt="">
+        <h4>Casio Dolphine Watch</h4>
+        <p>RM230</p>
+        <button onclick="addToCart(32,'Casio Dolphine Watch', 230, 'img/Casio Dolphin Leather Watch for Women in Brown.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/cat eye matte.jpg" alt="">
+        <h4>Cat Eye Matte Glasses &nbsp;</h4>
+        <p>RM 100</p>
+        <button onclick="addToCart(33,'Cat Eye Matte Glasses', 100 , 'img/cat eye matte.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Plain Faux Fur Earmuffs.jpg" alt="">
+        <h4>Plain Faux Fur Earmuffs&nbsp; &nbsp;</h4>
+        <p>RM75</p>
+        <button onclick="addToCart(34,'Plain Faux Fur Earmuffs', 75, 'img/Plain Faux Fur Earmuffs.jpg')">Add to Cart</button>
+      </div>
+		
+	  <div class="product-card">
+        <img src="img/escama pearl earrings.jpg" alt="">
+        <h4>Escama Pearl Earrings&nbsp;</h4>
+        <p>RM49</p>
+        <button onclick="addToCart(35,'Escama Pearl Earrings', 49 , 'img/escama pearl earrings.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Gema Crystal Bracelet.jpg" alt="">
+        <h4>Gema Crystal Bracelet&nbsp; &nbsp;</h4>
+        <p>RM99</p>
+        <button onclick="addToCart(36,'Gema Crystal Bracelet', 99, 'img/Gema Crystal Bracelet.jpg')">Add to Cart</button>
+      </div>
+		
+	  <div class="product-card">
+        <img src="img/Hair Clip with Bow.jpg" alt="">
+        <h4>&nbsp;Hair Clip With Bow</h4>
+        <p>RM65</p>
+        <button onclick="addToCart(37,'Hair Clip With Bow', 65 , 'img/Hair Clip with Bow.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Diamond Dial Bangle Watch.jpg" alt="">
+        <h4>Diamond Dial Bangle Watch&nbsp; &nbsp;</h4>
+        <p>RM359</p>
+        <button onclick="addToCart(38,'Diamond Dial Bangle Watch', 359 , 'img/Diamond Dial Bangle Watch.jpg')">Add to Cart</button>
+      </div>	
+
+      <div class="product-card">
+        <img src="img/Monaco Necklace in Gold _ Birdy Grey.jpg" alt="">
+        <h4>&nbsp; &nbsp; &nbsp; Monaco Necklace&nbsp; &nbsp; &nbsp;</h4>
+        <p>RM89</p>
+        <button onclick="addToCart(39,'Monaco Necklace', 89 , 'img/Monaco Necklace in Gold _ Birdy Grey.jpg')">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="img/Pack Of 3 Pearl Necklaces.jpg" alt="">
+        <h4>Pack Of 3 Pearl Necklaces&nbsp;</h4>
+        <p>RM110</p>
+        <button onclick="addToCart(40,'Pack Of 3 Pearl Necklaces', 110 , 'img/Pack Of 3 Pearl Necklaces.jpg')">Add to Cart</button>
+      </div>
+    </div>
+</div>
+
+  <footer>© 2025 Bloomé. All rights reserved.</footer>
+
+  <script>
+    function addToCart(name, price, img) {
+      let cart = JSON.parse(localStorage.getItem('bloome_cart')) || [];
+      const existing = cart.find(item => item.name === name);
+      if (existing) existing.quantity++;
+      else cart.push({ name, price, img, quantity: 1 });
+
+      localStorage.setItem('bloome_cart', JSON.stringify(cart));
+      alert(`${name} added to cart!`);
+    }
+  </script>
+</body>
+</html>

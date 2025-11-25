@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Dashboard - Bloomé</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #fffaf6 0%, #f2e9df 100%);
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background-color: #b3c8bf;
+      color: #2e3b36;
+      padding: 20px;
+      text-align: center;
+      font-weight: 600;
+      font-size: 24px;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 50px auto;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 8px 28px rgba(0,0,0,0.08);
+      padding: 30px 40px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #6b9080;
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      background: #8aa79e;
+      color: white;
+      padding: 12px 18px;
+      border: none;
+      border-radius: 10px;
+      font-size: 14px;
+      cursor: pointer;
+      margin: 8px;
+      transition: 0.2s ease;
+    }
+
+    .btn:hover {
+      background: #7a988e;
+      transform: translateY(-2px);
+    }
+
+    .profile {
+      background-color: #C7BB86;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 25px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #777;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <header>🌿 Bloomé User Dashboard 🌿</header>
+
+  <div class="container">
+    <h2>Welcome, Beautiful!</h2>
+    <div class="profile">
+      <p><strong>Name:</strong> Wani Bloomé</p>
+      <p><strong>Email:</strong> wani@bloome.com</p>
+      <p><strong>Role:</strong> User</p>
+    </div>
+
+    <button class="btn" onclick="window.location.href='index.html'">Shop Now 🛍️</button>
+    <button class="btn">View My Orders</button>
+    <button class="btn">Wishlist</button>
+    <button class="btn" onclick="window.location.href='login.html'">Logout</button>
+  </div>
+
+  <footer>© 2025 Bloomé. All rights reserved.</footer>
+</body>
+</html>

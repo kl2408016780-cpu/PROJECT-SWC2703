@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register - Bloomé</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #fffaf6 0%, #f2e9df 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      color: #333;
+    }
+
+    .register-container {
+      background: #ffffff;
+      padding: 40px 50px;
+      border-radius: 16px;
+      box-shadow: 0 8px 28px rgba(0,0,0,0.08);
+      width: 380px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #6b9080;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 10px;
+      border: 1px solid #b3c8bf;
+      font-size: 14px;
+      outline: none;
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    input:focus, select:focus {
+      border-color: #8aa79e;
+    }
+
+    button {
+      background: #8aa79e;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 10px;
+      width: 100%;
+      font-size: 15px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: 0.2s ease;
+    }
+
+    button:hover {
+      background: #7a988e;
+      transform: translateY(-2px);
+    }
+
+    p {
+      margin-top: 14px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    a {
+      color: #8aa79e;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="register-container">
+    <h2>Create Your Bloomé Account</h2>
+    <form action="register.php" method="POST">
+      <input type="text" name="username" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="password" name="password" placeholder="Password" required>
+
+      <select name="role" required>
+        <option value="">Select Role</option>
+        <option value="user">User</option>
+        <option value="staff">Admin</option>
+      </select>
+
+      <button type="submit">Register</button>
+    </form>
+    <p>Already have an account? <a href="login.html">Login here</a></p>
+  </div>
+</body>
+</html>
